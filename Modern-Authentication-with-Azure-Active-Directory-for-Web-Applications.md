@@ -17,3 +17,12 @@ User's identity is the collection of attributes that are relevant for the applic
 After an attribute is serialized into a signed token, it becomes a claim.
 
 Token format examples: SAML, JWT.
+
+## Round-trip web apps, first-generation protocols
+Session-cookie approach works well for single domain: browsers save cookies per domain and automatically include them whenever a request to the corresponding domain is made.
+SAML: Security Assertion Markup Language, solves cross-domain SSO problem.
+WS-Federation: another web sign-on protocol.
+
+
+
+
