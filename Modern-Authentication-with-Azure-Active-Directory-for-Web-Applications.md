@@ -5,6 +5,7 @@
 ## Claims-based identity
 
 Identity providers (IdP): authority
+
 An application that trusts an IdP: relying party
 
 IdP metadata: unique identifier, specific endpoint, X.509 certificate
